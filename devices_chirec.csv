@@ -1,0 +1,7 @@
+DeviceName,Model,SerialNumber,Site,Department,RiskClass,LastMaintenance,MaintenanceIntervalDays,IPAddress,LastSoftwareUpdate,Status,NextMaintenance,NetworkStatus,CyberSecurity,DaysToNext,CE_Mark,MDR_Class,CalibrationCert,PasswordLastChange,FirewallEnabled
+Monitor Philips IntelliVue,MX450,PHX12345,Delta,Soins intensifs,IIb,2024-06-01,180,192.168.10.12,2024-05-01,⚠️ Overdue,2024-11-28,🔴 Offline,🔴 Vulnerable,-483,,,,,
+Infusion Pump B. Braun,Perfusor Space,BBR98765,Edith Cavell,Bloc opératoire,IIb,2023-11-15,365,192.168.10.47,2023-01-10,⚠️ Overdue,2024-11-14,🔴 Offline,🔴 Vulnerable,-497,,,,,
+Ultrasound Siemens,Acuson Juniper,SIJ56789,Ste-Anne,Radiologie,IIa,2024-04-10,270,192.168.11.23,2024-02-15,⚠️ Overdue,2025-01-05,🔴 Offline,🔴 Vulnerable,-445,,,,,
+Defibrillator Zoll,R Series,ZOL33456,Braine-l’Alleud,Urgences,III,2023-12-30,365,192.168.10.54,2023-12-01,⚠️ Overdue,2024-12-29,🔴 Offline,🔴 Vulnerable,-452,,,,,
+Monitor,,,Delta,,I,2026-03-26,180,192.168.138.130,2025-09-18,✅ OK,2026-09-22,🔴 Offline,🟡 Outdated,180,Yes,I,,2025-10-05,True
+Monitor Philips IntelliVue,,,Delta,,I,2026-03-26,180,192.168.47.3,2025-06-22,✅ OK,2026-09-22,🔴 Offline,🟡 Outdated,180,Yes,I,,2025-05-24,True
